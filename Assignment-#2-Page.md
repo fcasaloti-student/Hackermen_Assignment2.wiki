@@ -17,4 +17,4 @@ Daniil: Make the programming part of this assignment more one-person related - g
 
 Fabio: My recommendation for future sections would be controlling the development of this assignment using issues on the Kanban board, as its a good opportunity to see the value of this tool to manage simultaneous coding.
 
-Fernando: I would change the Tomcat Server and would use SpringBoot (If it could be used on quizzes and exams). It has more documentation, tutorials, and plug-and-play features, what would release us to work more effectively on processes. I think that we spend a lot of time solving platform issues than performing engineering.
+Fernando: I would change the frameworks that we are using to develop this project. There are a lot of incompatibilities and lack of documentation to implement even trivial features. I think that we could spend more time in Engineering and less on technical issues.
